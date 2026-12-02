@@ -242,6 +242,16 @@
    "price": 187.22,
    "value": 9552.46,
    "reason": "trailing +62% and every forecast year (weakest +2 +41.5%) >= G in 41.3%; replaces FIX (upside +45% vs +22%) (post-report review)"
+  },
+  {
+   "date": "2026-12-02",
+   "price_date": "2026-12-01",
+   "sym": "COHR",
+   "side": "SELL",
+   "shares": 51.022668,
+   "price": 265.86,
+   "value": 13564.89,
+   "reason": "+2 year +41.5% < G out 42.6% (monthly sweep)"
   }
  ],
  "runs": [
@@ -269,8 +279,11 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-28",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
- "last_close": "2026-11-30",
- "free": []
+ "last_close": "2026-12-01",
+ "free": [
+  13564.89
+ ]
 }
