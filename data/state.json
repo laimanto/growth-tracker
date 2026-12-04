@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "utc": "2026-10-24 15:02",
-   "eps_fetched": 0,
-   "trades": 0,
-   "secs": 45
-  },
-  {
    "utc": "2026-10-24 15:08",
    "eps_fetched": 0,
    "trades": 0,
@@ -359,6 +353,12 @@
    "eps_fetched": 227,
    "trades": 0,
    "secs": 136
+  },
+  {
+   "utc": "2026-12-04 10:45",
+   "eps_fetched": 155,
+   "trades": 0,
+   "secs": 108
   }
  ]
 }
