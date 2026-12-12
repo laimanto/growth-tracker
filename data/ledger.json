@@ -252,6 +252,16 @@
    "price": 265.86,
    "value": 13564.89,
    "reason": "+2 year +41.5% < G out 42.6% (monthly sweep)"
+  },
+  {
+   "date": "2026-12-12",
+   "price_date": "2026-12-11",
+   "sym": "GDDY",
+   "side": "BUY",
+   "shares": 131.890036,
+   "price": 102.85,
+   "value": 13564.89,
+   "reason": "trailing +26% and every forecast year (weakest +2 +21.4%) >= G in 18.7% (empty-slot refill)"
   }
  ],
  "runs": [
@@ -287,10 +297,9 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
- "last_close": "2026-12-10",
- "free": [
-  13564.89
- ]
+ "last_close": "2026-12-11",
+ "free": []
 }
