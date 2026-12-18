@@ -10,9 +10,9 @@
 "px": 61.65
 },
 "ABT": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 103.7
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 103.69
 },
 "ABBV": {
 "state": "OUT",
@@ -20,14 +20,14 @@
 "px": 285.64
 },
 "ACN": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 249.37
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 213.98
 },
 "ADBE": {
-"state": "OUT",
-"since": "2026-12-09",
-"px": 208.10000610351562
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 202.45
 },
 "AMD": {
 "state": "OUT",
@@ -50,9 +50,9 @@
 "px": 173.07
 },
 "APD": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 307.15
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 288.83
 },
 "ABNB": {
 "state": "OUT",
@@ -80,9 +80,9 @@
 "px": 154.51
 },
 "ALLE": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 178.98
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 180.08
 },
 "LNT": {
 "state": "OUT",
@@ -95,14 +95,14 @@
 "px": 253.19
 },
 "GOOGL": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 320.21
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 279.92
 },
 "GOOG": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 317.28
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 275.29
 },
 "MO": {
 "state": "OUT",
@@ -145,9 +145,9 @@
 "px": 188.97
 },
 "AWK": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 142.75
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 153.58
 },
 "AMP": {
 "state": "OUT",
@@ -165,9 +165,9 @@
 "px": 439.26
 },
 "APH": {
-"state": "OUT",
-"since": "2026-11-06",
-"px": 74.59
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 77.4
 },
 "ADI": {
 "state": "OUT",
@@ -175,9 +175,9 @@
 "px": 391.07
 },
 "AON": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 303.52
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 316.49
 },
 "APA": {
 "state": "OUT",
@@ -195,14 +195,14 @@
 "px": 347.73
 },
 "AMAT": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 377.24
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 326.57
 },
 "APP": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 260.25
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 450.08
 },
 "APTV": {
 "state": "OUT",
@@ -230,9 +230,9 @@
 "px": 172.37
 },
 "AJG": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 268.04
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 275.3
 },
 "AIZ": {
 "state": "OUT",
@@ -245,9 +245,9 @@
 "px": 20.93
 },
 "ATO": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 172.21
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 162.72
 },
 "ADSK": {
 "state": "OUT",
@@ -265,14 +265,14 @@
 "px": 3200.76
 },
 "AVY": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 181.83
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 172.52
 },
 "AXON": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 420.37
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 414.61
 },
 "BKR": {
 "state": "OUT",
@@ -295,9 +295,9 @@
 "px": 25.3
 },
 "BDX": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 198.91
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 207.3
 },
 "BRK-B": {
 "state": "OUT",
@@ -355,19 +355,19 @@
 "px": 155.83
 },
 "BSX": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 45.69
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 45.34
 },
 "BMY": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 61.48
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 53.93
 },
 "AVGO": {
-"state": "HOLD",
-"since": "2026-10-23",
-"px": 321.68
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 389.05
 },
 "BR": {
 "state": "OUT",
@@ -420,9 +420,9 @@
 "px": 249.57
 },
 "CCL": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 26.11
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 29.34
 },
 "CARR": {
 "state": "OUT",
@@ -430,9 +430,9 @@
 "px": 56.24
 },
 "CVNA": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 57.81
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 77.37
 },
 "CASY": {
 "state": "OUT",
@@ -475,14 +475,14 @@
 "px": 41.07
 },
 "CF": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 120.68
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 107.07
 },
 "CRL": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 345.37
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 341.09
 },
 "SCHW": {
 "state": "OUT",
@@ -500,9 +500,9 @@
 "px": 233.21
 },
 "CMG": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 27.52
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 34.59
 },
 "CB": {
 "state": "OUT",
@@ -530,14 +530,14 @@
 "px": 176.3
 },
 "CTAS": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 224.1
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 225.39
 },
 "CSCO": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 106.5
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 125.22
 },
 "C": {
 "state": "OUT",
@@ -575,9 +575,9 @@
 "px": 70.54
 },
 "COHR": {
-"state": "OUT",
-"since": "2026-12-09",
-"px": 240.75999450683594
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 287.37
 },
 "COIN": {
 "state": "NO DATA",
@@ -595,9 +595,9 @@
 "px": 22.69
 },
 "FIX": {
-"state": "OUT",
-"since": "2026-11-20",
-"px": 1042.469970703125
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 1209.93
 },
 "COP": {
 "state": "OUT",
@@ -605,9 +605,9 @@
 "px": 150.8
 },
 "ED": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 115.74
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 113.86
 },
 "STZ": {
 "state": "OUT",
@@ -635,9 +635,9 @@
 "px": 123.69
 },
 "CPAY": {
-"state": "OUT",
-"since": "2026-10-30",
-"px": 400.94000244140625
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 462.51
 },
 "CSGP": {
 "state": "HOLD",
@@ -670,9 +670,9 @@
 "px": 50.79
 },
 "CMI": {
-"state": "OUT",
-"since": "2026-11-18",
-"px": 427.1600036621094
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 435.25
 },
 "CVS": {
 "state": "OUT",
@@ -680,19 +680,19 @@
 "px": 93.47
 },
 "DHR": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 230.5
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 234.16
 },
 "DRI": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 212.4
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 231.51
 },
 "DDOG": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 269.65
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 201.23
 },
 "DVA": {
 "state": "WATCH",
@@ -820,9 +820,9 @@
 "px": 57.35
 },
 "EW": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 89.07
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 106.3
 },
 "ELV": {
 "state": "OUT",
@@ -835,9 +835,9 @@
 "px": 647.66
 },
 "EMR": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 161.59
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 159.3
 },
 "ETR": {
 "state": "OUT",
@@ -845,9 +845,9 @@
 "px": 107.34
 },
 "EOG": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 163.03
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 138.6
 },
 "EQT": {
 "state": "OUT",
@@ -860,9 +860,9 @@
 "px": 182.36
 },
 "EQIX": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 955.03
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 1049.55
 },
 "ERIE": {
 "state": "OUT",
@@ -935,14 +935,14 @@
 "px": 455.42
 },
 "FDS": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 331.32
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 295.31
 },
 "FICO": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 815.31
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 633.13
 },
 "FAST": {
 "state": "NO DATA",
@@ -970,14 +970,14 @@
 "px": 259.92999267578125
 },
 "FIS": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 37.53
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 23.98
 },
 "FITB": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 52.98
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 45.97
 },
 "FSLR": {
 "state": "WATCH",
@@ -1035,9 +1035,9 @@
 "px": 65.18
 },
 "GRMN": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 293.74
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 273.16
 },
 "IT": {
 "state": "OUT",
@@ -1065,9 +1065,9 @@
 "px": 24.88
 },
 "GNRC": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 186.92
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 227.57
 },
 "GD": {
 "state": "OUT",
@@ -1075,9 +1075,9 @@
 "px": 349.36
 },
 "GIS": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 34.39
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 30.8
 },
 "GM": {
 "state": "OUT",
@@ -1095,14 +1095,14 @@
 "px": 156.04
 },
 "GPN": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 82.82
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 85.68
 },
 "GL": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 154.79
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 139.28
 },
 "GDDY": {
 "state": "HOLD",
@@ -1145,9 +1145,9 @@
 "px": 84.96
 },
 "HSY": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 169.64
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 168.82
 },
 "HPE": {
 "state": "WATCH",
@@ -1185,9 +1185,9 @@
 "px": 24.72
 },
 "HWM": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 185.91
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 240.92
 },
 "HPQ": {
 "state": "OUT",
@@ -1275,9 +1275,9 @@
 "px": 94.15
 },
 "IP": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 33.19
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 29.35
 },
 "INTU": {
 "state": "OUT",
@@ -1295,9 +1295,9 @@
 "px": 28.06
 },
 "INVH": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 27.54
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 27.13
 },
 "IQV": {
 "state": "OUT",
@@ -1305,9 +1305,9 @@
 "px": 279.36
 },
 "IRM": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 109.96
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 111.31
 },
 "JBHT": {
 "state": "OUT",
@@ -1315,9 +1315,9 @@
 "px": 226.03
 },
 "JBL": {
-"state": "WATCH",
-"since": "2026-10-23",
-"px": 273.97
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 308.0
 },
 "JKHY": {
 "state": "OUT",
@@ -1340,9 +1340,9 @@
 "px": 143.96
 },
 "JPM": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 331.58
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 300.9
 },
 "KVUE": {
 "state": "NO DATA",
@@ -1360,9 +1360,9 @@
 "px": 21.08
 },
 "KEYS": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 314.77
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 330.58
 },
 "KMB": {
 "state": "OUT",
@@ -1370,14 +1370,14 @@
 "px": 110.15
 },
 "KIM": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 23.62
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 24.52
 },
 "KMI": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 34.43
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 31.79
 },
 "KKR": {
 "state": "OUT",
@@ -1385,14 +1385,14 @@
 "px": 91.34
 },
 "KLAC": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 145.61
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 151.3
 },
 "KHC": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 24.8
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 23.5
 },
 "KR": {
 "state": "OUT",
@@ -1425,9 +1425,9 @@
 "px": 136.08
 },
 "LEN": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 84.92
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 66.09
 },
 "LII": {
 "state": "OUT",
@@ -1450,9 +1450,9 @@
 "px": 173.44
 },
 "LMT": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 604.18
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 582.65
 },
 "L": {
 "state": "NO DATA",
@@ -1460,9 +1460,9 @@
 "px": 112.01
 },
 "LOW": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 198.68
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 215.64
 },
 "LULU": {
 "state": "OUT",
@@ -1470,9 +1470,9 @@
 "px": 99.01
 },
 "LITE": {
-"state": "HOLD",
-"since": "2026-11-16",
-"px": 546.0
+"state": "SELL",
+"since": "2026-12-17",
+"px": 699.42
 },
 "LYB": {
 "state": "OUT",
@@ -1905,9 +1905,9 @@
 "px": 175.91
 },
 "DGX": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 241.89
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 271.33
 },
 "Q": {
 "state": "NO DATA",
@@ -2005,9 +2005,9 @@
 "px": 450.31
 },
 "CRM": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 248.57
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 159.24
 },
 "SNDK": {
 "state": "NO DATA",
@@ -2400,9 +2400,9 @@
 "px": 73.33
 },
 "GWW": {
-"state": "OUT",
-"since": "2026-10-23",
-"px": 1349.9
+"state": "NO DATA",
+"since": "2026-12-17",
+"px": 1401.25
 },
 "WAB": {
 "state": "OUT",
