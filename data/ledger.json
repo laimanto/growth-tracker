@@ -1,309 +1,301 @@
 {
  "capital": 100000.0,
- "start": "2026-10-24",
+ "start": "2026-10-23",
  "price_date": "2026-10-23",
  "trades": [
   {
-   "date": "2026-10-24",
+   "date": "2026-10-23",
    "price_date": "2026-10-23",
    "sym": "AVGO",
    "side": "BUY",
    "shares": 31.086794,
    "price": 321.68,
    "value": 10000.0,
-   "reason": "initial portfolio: trailing +55% and every forecast year (weakest +2 +60.8%) >= entry bar 37.9%"
+   "reason": "initial portfolio: trailing +55%, weakest forecast year +60.8% >= G in 37.9% (reconstructed from signal history)"
   },
   {
-   "date": "2026-10-24",
+   "date": "2026-10-23",
    "price_date": "2026-10-23",
    "sym": "STX",
    "side": "BUY",
    "shares": 15.86068,
    "price": 630.49,
    "value": 10000.0,
-   "reason": "initial portfolio: trailing +92% and every forecast year (weakest +1 +56.7%) >= entry bar 46.7%"
+   "reason": "initial portfolio: trailing +92%, weakest forecast year +56.7% >= G in 46.7% (reconstructed from signal history)"
   },
   {
-   "date": "2026-10-24",
+   "date": "2026-10-23",
    "price_date": "2026-10-23",
    "sym": "NVDA",
    "side": "BUY",
    "shares": 47.402351,
    "price": 210.96,
    "value": 10000.0,
-   "reason": "initial portfolio: trailing +97% and every forecast year (weakest +2 +38.6%) >= entry bar 34.6%"
+   "reason": "initial portfolio: trailing +97%, weakest forecast year +38.6% >= G in 34.6% (reconstructed from signal history)"
   },
   {
-   "date": "2026-10-24",
+   "date": "2026-10-23",
    "price_date": "2026-10-23",
    "sym": "GDDY",
    "side": "BUY",
    "shares": 88.660342,
    "price": 112.79,
    "value": 10000.0,
-   "reason": "initial portfolio: trailing +27% and every forecast year (weakest Cur +19.0%) >= entry bar 16.2%"
+   "reason": "initial portfolio: trailing +27%, weakest forecast year +19.0% >= G in 16.4% (reconstructed from signal history)"
   },
   {
-   "date": "2026-10-24",
+   "date": "2026-10-23",
    "price_date": "2026-10-23",
    "sym": "APH",
    "side": "BUY",
    "shares": 134.970981,
    "price": 74.09,
    "value": 10000.0,
-   "reason": "initial portfolio: trailing +73% and every forecast year (weakest +1 +24.0%) >= entry bar 19.8%"
+   "reason": "initial portfolio: trailing +73%, weakest forecast year +24.0% >= G in 19.8% (reconstructed from signal history)"
   },
   {
-   "date": "2026-11-01",
+   "date": "2026-10-26",
+   "price_date": "2026-10-26",
+   "sym": "APH",
+   "side": "SELL",
+   "shares": 134.970981,
+   "price": 75.27,
+   "value": 10159.27,
+   "reason": "weakest forecast year +24.0% < G out 32.0% (reconstructed from signal history) (rule sell)"
+  },
+  {
+   "date": "2026-10-30",
    "price_date": "2026-10-30",
    "sym": "LUV",
    "side": "BUY",
-   "shares": 235.682299,
+   "shares": 239.436012,
    "price": 42.43,
-   "value": 10000.0,
-   "reason": "trailing +128% and every forecast year (weakest +2 +33.0%) >= G in 23.6% (post-report review)"
+   "value": 10159.27,
+   "reason": "trailing +128%, weakest forecast year +33.0% >= G in 23.6% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-01",
+   "date": "2026-10-30",
    "price_date": "2026-10-30",
    "sym": "HPE",
    "side": "BUY",
    "shares": 181.521147,
    "price": 55.09,
    "value": 10000.0,
-   "reason": "trailing +68% and every forecast year (weakest +1 +23.6%) >= G in 19.9% (empty-slot refill)"
+   "reason": "trailing +68%, weakest forecast year +23.6% >= G in 19.9% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-05",
+   "date": "2026-11-04",
    "price_date": "2026-11-04",
    "sym": "WDC",
    "side": "BUY",
-   "shares": 30.880401,
+   "shares": 30.8804,
    "price": 323.83,
    "value": 10000.0,
-   "reason": "trailing +99% and every forecast year (weakest +1 +63.4%) >= G in 29.6% (post-report review)"
+   "reason": "trailing +99%, weakest forecast year +63.4% >= G in 29.6% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-05",
+   "date": "2026-11-04",
    "price_date": "2026-11-04",
    "sym": "FIX",
    "side": "BUY",
-   "shares": 9.163299,
+   "shares": 9.163298,
    "price": 1091.3101,
    "value": 10000.0,
-   "reason": "trailing +96% and every forecast year (weakest +1 +32.0%) >= G in 30.1% (post-report review)"
+   "reason": "trailing +96%, weakest forecast year +32.0% >= G in 30.1% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-07",
-   "price_date": "2026-11-06",
-   "sym": "APH",
-   "side": "SELL",
-   "shares": 134.970981,
-   "price": 74.59,
-   "value": 10067.49,
-   "reason": "+1 year +27.9% < G out 31.8% (post-report review)"
-  },
-  {
-   "date": "2026-11-07",
-   "price_date": "2026-11-06",
-   "sym": "STLD",
-   "side": "BUY",
-   "shares": 45.165929,
-   "price": 222.9,
-   "value": 10067.49,
-   "reason": "trailing +79% and every forecast year (weakest +1 +22.3%) >= G in 22.1% (empty-slot refill)"
-  },
-  {
-   "date": "2026-11-10",
+   "date": "2026-11-09",
    "price_date": "2026-11-09",
    "sym": "CSGP",
    "side": "BUY",
-   "shares": 320.102435,
+   "shares": 320.102433,
    "price": 31.24,
    "value": 10000.0,
-   "reason": "trailing +53% and every forecast year (weakest +1 +25.9%) >= G in 21.3% (post-report review)"
+   "reason": "trailing +53%, weakest forecast year +25.9% >= G in 21.3% (reconstructed from signal history) (empty-slot refill)"
+  },
+  {
+   "date": "2026-11-09",
+   "price_date": "2026-11-09",
+   "sym": "ALNY",
+   "side": "BUY",
+   "shares": 63.852883,
+   "price": 156.61,
+   "value": 10000.0,
+   "reason": "trailing +246%, weakest forecast year +29.6% >= G in 29.6% (reconstructed from signal history) (empty-slot refill)"
   },
   {
    "date": "2026-11-10",
-   "price_date": "2026-11-09",
+   "price_date": "2026-11-10",
    "sym": "HPE",
    "side": "SELL",
    "shares": 181.521147,
-   "price": 47.54,
-   "value": 8629.52,
-   "reason": "replaced by ALNY: 12m upside +13% vs +25% (post-report review)"
+   "price": 47.93,
+   "value": 8700.31,
+   "reason": "replaced by FLEX: 12m upside +13% vs +32% (swap)"
   },
   {
    "date": "2026-11-10",
-   "price_date": "2026-11-09",
-   "sym": "ALNY",
-   "side": "BUY",
-   "shares": 55.101944,
-   "price": 156.61,
-   "value": 8629.52,
-   "reason": "trailing +246% and every forecast year (weakest +1 +29.7%) >= G in 29.6%; replaces HPE (upside +25% vs +13%) (post-report review)"
-  },
-  {
-   "date": "2026-11-11",
-   "price_date": "2026-11-10",
-   "sym": "STLD",
-   "side": "SELL",
-   "shares": 45.165929,
-   "price": 236.12,
-   "value": 10664.58,
-   "reason": "replaced by FLEX: 12m upside +15% vs +32% (post-report review)"
-  },
-  {
-   "date": "2026-11-11",
    "price_date": "2026-11-10",
    "sym": "FLEX",
    "side": "BUY",
-   "shares": 140.157434,
+   "shares": 114.342339,
    "price": 76.09,
-   "value": 10664.58,
-   "reason": "trailing +32% and every forecast year (weakest Cur +53.2%) >= G in 24.1%; replaces STLD (upside +32% vs +15%) (post-report review)"
+   "value": 8700.31,
+   "reason": "trailing +32%, weakest forecast year +53.2% >= G in 24.1% (reconstructed from signal history); replaces HPE (upside +32% vs +13%) (swap)"
   },
   {
-   "date": "2026-11-12",
+   "date": "2026-11-11",
    "price_date": "2026-11-11",
    "sym": "ALNY",
    "side": "SELL",
-   "shares": 55.101944,
+   "shares": 63.852883,
    "price": 159.85,
-   "value": 8808.05,
-   "reason": "+1 year +24.9% < G out 25.3% (post-report review)"
+   "value": 10206.88,
+   "reason": "weakest forecast year +24.9% < G out 25.3% (reconstructed from signal history) (rule sell)"
   },
   {
-   "date": "2026-11-12",
+   "date": "2026-11-11",
    "price_date": "2026-11-11",
    "sym": "GDDY",
    "side": "SELL",
    "shares": 88.660342,
    "price": 113.54,
    "value": 10066.5,
-   "reason": "+2 year +13.3% < G out 16.2% (post-report review)"
+   "reason": "weakest forecast year +13.2% < G out 16.2% (reconstructed from signal history) (rule sell)"
   },
   {
-   "date": "2026-11-12",
+   "date": "2026-11-11",
    "price_date": "2026-11-11",
    "sym": "HPE",
    "side": "BUY",
-   "shares": 200.328263,
+   "shares": 203.122057,
    "price": 50.25,
-   "value": 10066.5,
-   "reason": "trailing +68% and every forecast year (weakest +1 +23.6%) >= G in 19.8% (empty-slot refill)"
+   "value": 10206.88,
+   "reason": "trailing +68%, weakest forecast year +23.6% >= G in 19.8% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-11-16",
    "price_date": "2026-11-16",
    "sym": "LITE",
    "side": "BUY",
-   "shares": 16.13196,
+   "shares": 18.436813,
    "price": 546.0,
-   "value": 8808.05,
-   "reason": "trailing +299% and every forecast year (weakest +1 +60.9%) >= G in 59.9% (post-report review)"
+   "value": 10066.5,
+   "reason": "trailing +299%, weakest forecast year +60.9% >= G in 59.9% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-11-18",
    "price_date": "2026-11-18",
-   "sym": "HPE",
+   "sym": "FIX",
    "side": "SELL",
-   "shares": 200.328263,
-   "price": 45.78,
-   "value": 9171.03,
-   "reason": "replaced by XYZ: 12m upside +13% vs +27% (post-report review)"
+   "shares": 9.163298,
+   "price": 1140.59,
+   "value": 10451.57,
+   "reason": "weakest forecast year +23.5% < G out 26.5% (reconstructed from signal history) (rule sell)"
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-11-18",
    "price_date": "2026-11-18",
    "sym": "XYZ",
    "side": "BUY",
-   "shares": 116.074261,
+   "shares": 132.28156,
    "price": 79.01,
-   "value": 9171.03,
-   "reason": "trailing +50% and every forecast year (weakest +1 +29.7%) >= G in 29.4%; replaces HPE (upside +27% vs +13%) (post-report review)"
+   "value": 10451.57,
+   "reason": "trailing +50%, weakest forecast year +29.7% >= G in 29.4% (reconstructed from signal history) (empty-slot refill)"
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-11-20",
    "price_date": "2026-11-20",
-   "sym": "FIX",
+   "sym": "HPE",
    "side": "SELL",
-   "shares": 9.163299,
-   "price": 1042.47,
-   "value": 9552.46,
-   "reason": "replaced by COHR: 12m upside +22% vs +45% (post-report review)"
+   "shares": 203.122057,
+   "price": 40.91,
+   "value": 8309.72,
+   "reason": "replaced by COHR: 12m upside +12% vs +45% (swap)"
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-11-20",
    "price_date": "2026-11-20",
    "sym": "COHR",
    "side": "BUY",
-   "shares": 51.022668,
+   "shares": 44.384806,
    "price": 187.22,
-   "value": 9552.46,
-   "reason": "trailing +62% and every forecast year (weakest +2 +41.5%) >= G in 41.3%; replaces FIX (upside +45% vs +22%) (post-report review)"
+   "value": 8309.72,
+   "reason": "trailing +62%, weakest forecast year +41.5% >= G in 40.9% (reconstructed from signal history); replaces HPE (upside +45% vs +12%) (swap)"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-01",
    "price_date": "2026-12-01",
    "sym": "COHR",
    "side": "SELL",
-   "shares": 51.022668,
+   "shares": 44.384806,
    "price": 265.86,
-   "value": 13564.89,
-   "reason": "+2 year +41.5% < G out 42.6% (monthly sweep)"
+   "value": 11800.14,
+   "reason": "weakest forecast year +41.5% < G out 42.6% (reconstructed from signal history) (rule sell)"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "price_date": "2026-12-11",
    "sym": "GDDY",
    "side": "BUY",
-   "shares": 131.890036,
+   "shares": 114.731551,
    "price": 102.85,
-   "value": 13564.89,
-   "reason": "trailing +26% and every forecast year (weakest +2 +21.4%) >= G in 18.7% (empty-slot refill)"
+   "value": 11800.14,
+   "reason": "trailing +26%, weakest forecast year +21.4% >= G in 18.7% (reconstructed from signal history) (empty-slot refill)"
+  },
+  {
+   "date": "2026-12-17",
+   "price_date": "2026-12-17",
+   "sym": "LITE",
+   "side": "SELL",
+   "shares": 18.436813,
+   "price": 699.42,
+   "value": 12895.08,
+   "reason": "weakest forecast year +60.2% < G out 62.7% (reconstructed from signal history) (rule sell)"
   }
  ],
  "runs": [
-  "2026-10-24",
+  "2026-10-23",
+  "2026-10-26",
+  "2026-10-27",
   "2026-10-28",
   "2026-10-29",
-  "2026-10-29",
   "2026-10-30",
-  "2026-11-01",
-  "2026-11-03",
+  "2026-11-02",
+  "2026-11-04",
   "2026-11-05",
   "2026-11-06",
-  "2026-11-07",
+  "2026-11-09",
   "2026-11-10",
   "2026-11-11",
   "2026-11-12",
   "2026-11-13",
-  "2026-11-14",
+  "2026-11-16",
   "2026-11-17",
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
-  "2026-11-21",
+  "2026-11-23",
   "2026-11-24",
   "2026-11-25",
-  "2026-11-26",
-  "2026-11-28",
+  "2026-11-27",
+  "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05",
+  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12",
+  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17",
-  "2026-12-18"
+  "2026-12-17"
  ],
  "last_close": "2026-12-17",
- "free": []
+ "free": [
+  12895.08
+ ]
 }

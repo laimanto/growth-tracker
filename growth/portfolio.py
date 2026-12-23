@@ -1,19 +1,20 @@
 """Model (paper) portfolio: a ledger of trades that follows the signals. No orders are ever sent anywhere.
 
-  update  once per new market close: a BUY is bought at that close when the stock is in its post-report review
-          window (3-14 days after reporting) or at the first close of a new month (monthly sweep).
+  update  once per new market close: every trade - BUY, rule SELL, or a swap - executes at the very next close, any
+          day, once the stock's data is 'ready' (signals.py: forecasts settled, fiscal year rolled, fresh data).
+          v1.14 (rule SELL) + v1.15 (BUY, incl. a swap): Research Part 26 (whipsaw_test.py) found the old post-report
+          review window (3-14 days) / monthly-sweep timing added only noise, not protection - letting every trade
+          fire any day costs nothing in CAGR/DD/Sortino in either backtest and barely raises round-trip whipsaw
+          (quick round-trips are not money-losers; the small return drag from acting on both sides at once is a
+          trade-mix dilution effect - more, shorter, lower-return trades crowding out the long-held compounders -
+          not a protective delay being skipped).
           v1.11: an EMPTY slot is filled at once (any day) with the ready BUY with the most 12m upside - no waiting for
           the month start after a sale (Research Part 25c: 2008-24 +2.5 pts/yr, DD -31% vs -36%; 2022-26 neutral).
-          v1.14: a rule SELL (growth faded / PEG too high) executes at the very next close, any day, once ready - no
-          longer waits for the review window or month start (Research Part 26, whipsaw_test.py: letting SELL alone
-          trade any day barely changes round-trips, +-0 CAGR/DD in both backtests - the timing gate on buys is what
-          was doing the work, not the one on sells). A swap-sell (rule 3, replaced by a stronger new BUY) and the
-          quarterly prune still follow the BUY timing below, since they are driven by the BUY side.
           C.MAX_HOLD fixed slots; each stock keeps its own money (no trims, no rebalancing). A sale's whole value waits
           in cash (one free slot) for the next qualifier, which gets it all. When full, a new BUY replaces the holding
           with the lowest 12m upside if its own upside is >= C.SWAP_BUFFER higher. First close of each quarter: up to
-          every holding (or C.PRUNE_N) with upside below C.PRUNE_UPSIDE is sold (its money waits for the next qualifier).
-          v1.9: only stocks whose data is 'ready' (signals.py: forecasts settled, fiscal year rolled, fresh data) trade.
+          every holding (or C.PRUNE_N) with upside below C.PRUNE_UPSIDE is sold (its money waits for the next qualifier,
+          the one timing rule that is unchanged - it is not about report-settling, it is a periodic housekeeping sweep).
   trips   one row per position (first buy -> position closed), with P&L
   nav     daily value (cash earns 0)
 """
@@ -106,13 +107,11 @@ def update(L, S, d, up=None):
     pos, cash = positions(L)
     free = _free(L, pos, cash)
     done = []
-    tag = " (monthly sweep)" if month_sweep else " (post-report review)"
     for sym in sorted(pos):                                  # rule sells: any day once ready, the whole slot goes to cash (v1.14)
         x = sig.loc[sym] if sym in sig.index else None
         if x is not None and x.state == "SELL" and bool(x.get("ready", True)):
             val = pos[sym] * x.price
-            sell_tag = tag if (bool(x.get("in_review")) or month_sweep) else " (rule sell)"
-            _trade(L, d, sym, "SELL", pos.pop(sym), x.price, x.why + sell_tag, px_date)
+            _trade(L, d, sym, "SELL", pos.pop(sym), x.price, x.why + " (rule sell)", px_date)
             free.append(val); done.append(("SELL", sym))
     if prune_day:                                            # quarterly prune: least upside left
         weak = sorted((k for k in pos if _upside(up, k) < C.PRUNE_UPSIDE and k in sig.index and bool(sig.loc[k].get("ready", True))),
@@ -123,20 +122,19 @@ def update(L, S, d, up=None):
             free.append(val); done.append(("SELL", k))
     new = [s for s, x in sig.iterrows() if x.state == "BUY" and not bool(x.get("extra")) and bool(x.get("ready", True))
            and s not in pos]
-    timed = lambda s: bool(sig.loc[s].get("in_review")) or month_sweep
     new.sort(key=lambda s: -_upside(up, s))                  # most upside first
     for s in new:
         if free:                                             # empty slot: it gets the whole slot cash - any day (v1.11 refill)
             free.sort(reverse=True)
             amt = free.pop(0)
-            _trade(L, d, s, "BUY", amt / px[s], px[s], sig.loc[s].why + (tag if timed(s) else " (empty-slot refill)"), px_date)
+            _trade(L, d, s, "BUY", amt / px[s], px[s], sig.loc[s].why + " (empty-slot refill)", px_date)
             pos[s] = amt / px[s]; done.append(("BUY", s))
-        elif pos and timed(s):                               # full: replace the lowest-upside holding if clearly weaker
+        elif pos:                                            # full: replace the lowest-upside holding if clearly weaker - any day (v1.15)
             w = min(pos, key=lambda k: _upside(up, k))
             if _upside(up, s) >= _upside(up, w) + C.SWAP_BUFFER:
                 val = pos[w] * px[w]
-                _trade(L, d, w, "SELL", pos.pop(w), px[w], f"replaced by {s}: 12m upside {_upside(up, w):+.0%} vs {_upside(up, s):+.0%}" + tag, px_date)
-                _trade(L, d, s, "BUY", val / px[s], px[s], sig.loc[s].why + f"; replaces {w} (upside {_upside(up, s):+.0%} vs {_upside(up, w):+.0%})" + tag, px_date)
+                _trade(L, d, w, "SELL", pos.pop(w), px[w], f"replaced by {s}: 12m upside {_upside(up, w):+.0%} vs {_upside(up, s):+.0%} (swap)", px_date)
+                _trade(L, d, s, "BUY", val / px[s], px[s], sig.loc[s].why + f"; replaces {w} (upside {_upside(up, s):+.0%} vs {_upside(up, w):+.0%}) (swap)", px_date)
                 pos[s] = val / px[s]; done += [("SELL", w), ("BUY", s)]
     L["free"] = [round(f, 2) for f in free]
     L["runs"].append(d)
