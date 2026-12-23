@@ -104,6 +104,7 @@ td.below{background:var(--sellbg)!important;color:var(--sell)!important;font-wei
     <div class="card"><h2>Weights by sector</h2><div class="chart" id="pfSector"></div></div>
     <div class="card"><h2>Model portfolio set-up and activity</h2><table id="setupTab"></table></div></div>
   <div class="card"><h2>Trade log: positions (one row per buy → sell)</h2><p class="cap">Paper trades of the model portfolio, executed at the close. Entry price is the average purchase price, exit price the average sale price; P&amp;L includes partial sales from rebalancing. No orders are sent to any broker.</p>
+    <div class="ctrl"><div class="chips" id="tripChips"></div></div>
     <div class="topbar" data-for="tripWrap"><div></div></div><div class="tscroll" id="tripWrap"><table id="tripTab"></table></div>
     <details style="margin-top:10px"><summary class="cap" style="cursor:pointer">All individual trades (incl. rebalancing)</summary><div class="tscroll"><table id="trTab"></table></div></details></div>
 </section>
@@ -559,14 +560,30 @@ function pfSector() {
 }
 
 /* ---------- Trades ---------- */
-function trInit() {
-  const rows = D.trips.map(t => Object.assign({name: (BY[t.sym] || {}).name, days: Math.round(((t.exit_date ? Date.parse(t.exit_date) : Date.parse(D.price_date)) - Date.parse(t.entry_date)) / 864e5)}, t));
+const TRIP_STATUSES = ['open', 'closed'];
+let tripF = new Set(TRIP_STATUSES);
+let TRIPS = [];
+function tripTable() {
+  const rows = TRIPS.filter(r => tripF.has(r.status));
   table('tripTab', [{k: 'status', h: 'Status', l: 1, f: r => badge(r.status)}, {k: 'sym', h: 'Ticker', l: 1, f: r => `<b>${r.sym}</b>`}, {k: 'name', h: 'Name', l: 1},
     {k: 'entry_date', h: 'Buy date', f: r => r.entry_date, cls: r => fresh(r.entry_date) ? 'hl' : ''}, {k: 'entry_px', h: 'Buy $', f: r => px(r.entry_px)},
     {k: 'exit_date', h: 'Sell date', f: r => r.exit_date || '–', cls: r => fresh(r.exit_date) ? 'hl' : ''}, {k: 'exit_px', h: 'Sell $', f: r => r.exit_px != null ? px(r.exit_px) : (r.last_px != null ? px(r.last_px) + ' (last)' : '–')},
     {k: 'bought', h: 'Invested', f: r => money(r.bought)}, {k: 'pnl', h: 'P&L', f: r => money(r.pnl), cls: r => clsm(r.pnl)}, {k: 'pnl_pct', h: 'P&L %', f: r => pct(r.pnl_pct, 1), cls: r => cls(r.pnl_pct)},
     {k: 'days', h: 'Days', f: r => r.days}, {k: 'entry_reason', h: 'Buy reason', l: 1, rsn: 1}, {k: 'exit_reason', h: 'Sell reason', l: 1, rsn: 1, f: r => r.exit_reason || '–'}],
     rows, {sort: 'entry_date', click: openDetail});
+}
+function trInit() {
+  TRIPS = D.trips.map(t => Object.assign({name: (BY[t.sym] || {}).name, days: Math.round(((t.exit_date ? Date.parse(t.exit_date) : Date.parse(D.price_date)) - Date.parse(t.entry_date)) / 864e5)}, t));
+  const allOn = () => TRIP_STATUSES.every(s => tripF.has(s));
+  document.getElementById('tripChips').innerHTML = `<button type="button" class="${allOn() ? 'on' : ''}" data-s="ALL">All (${TRIPS.length})</button>` +
+    TRIP_STATUSES.map(s => `<button type="button" class="${tripF.has(s) ? 'on' : ''}" data-s="${s}">${s[0].toUpperCase() + s.slice(1)} (${TRIPS.filter(r => r.status === s).length})</button>`).join('');
+  document.querySelectorAll('#tripChips button').forEach(b => b.addEventListener('click', () => {
+    const s = b.dataset.s;
+    if (s === 'ALL') { const on = !allOn(); TRIP_STATUSES.forEach(x => on ? tripF.add(x) : tripF.delete(x)); }
+    else tripF.has(s) ? tripF.delete(s) : tripF.add(s);
+    document.querySelectorAll('#tripChips button').forEach(x => x.classList.toggle('on', x.dataset.s === 'ALL' ? allOn() : tripF.has(x.dataset.s)));
+    tripTable(); }));
+  tripTable();
   table('trTab', [{k: 'price_date', h: 'Close of', l: 1}, {k: 'side', h: 'Side', l: 1, f: r => badge(r.side === 'BUY' ? 'BUY' : 'SELL')}, {k: 'sym', h: 'Ticker', l: 1},
     {k: 'shares', h: 'Shares', f: r => r.shares.toFixed(3)}, {k: 'price', h: 'Price', f: r => px(r.price)}, {k: 'value', h: 'Value', f: r => money(r.value)}, {k: 'reason', h: 'Reason', l: 1, rsn: 1}],
     D.trades.map((t, i) => Object.assign({i}, t)), {sort: 'i'});
