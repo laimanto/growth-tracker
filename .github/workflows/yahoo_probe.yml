@@ -4,10 +4,12 @@ name: Yahoo Finance access probe
 # started getting HTTP 401 "Invalid Crumb" errors here on 2026-12-18 while the identical call works fine from the
 # user's own machine - consistent with Yahoo blocking GitHub Actions' IP ranges, not a code/library bug
 # (growth/yahoo_probe.py). Independent of update.yml; does not affect the main pipeline.
-# A RED run here = Yahoo is still blocked from GitHub Actions. Log: data/yahoo_probe.csv.
+# Each run gets a fresh runner VM from GitHub's large rotating IP pool, so a single pass/fail is one sample of
+# "is this particular IP blocked", not a verdict - hourly sampling (not daily) is what actually estimates the
+# failure RATE across the pool. A RED run = that sample's IP was blocked. Log: data/yahoo_probe.csv.
 on:
   schedule:
-    - cron: "0 12 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch: {}
 
 permissions:
