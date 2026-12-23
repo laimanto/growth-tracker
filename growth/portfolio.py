@@ -1,9 +1,14 @@
 """Model (paper) portfolio: a ledger of trades that follows the signals. No orders are ever sent anywhere.
 
-  update  once per new market close: a SELL is executed / a BUY bought at that close when the stock is in its
-          post-report review window (3-14 days after reporting) or at the first close of a new month (monthly sweep).
+  update  once per new market close: a BUY is bought at that close when the stock is in its post-report review
+          window (3-14 days after reporting) or at the first close of a new month (monthly sweep).
           v1.11: an EMPTY slot is filled at once (any day) with the ready BUY with the most 12m upside - no waiting for
           the month start after a sale (Research Part 25c: 2008-24 +2.5 pts/yr, DD -31% vs -36%; 2022-26 neutral).
+          v1.14: a rule SELL (growth faded / PEG too high) executes at the very next close, any day, once ready - no
+          longer waits for the review window or month start (Research Part 26, whipsaw_test.py: letting SELL alone
+          trade any day barely changes round-trips, +-0 CAGR/DD in both backtests - the timing gate on buys is what
+          was doing the work, not the one on sells). A swap-sell (rule 3, replaced by a stronger new BUY) and the
+          quarterly prune still follow the BUY timing below, since they are driven by the BUY side.
           C.MAX_HOLD fixed slots; each stock keeps its own money (no trims, no rebalancing). A sale's whole value waits
           in cash (one free slot) for the next qualifier, which gets it all. When full, a new BUY replaces the holding
           with the lowest 12m upside if its own upside is >= C.SWAP_BUFFER higher. First close of each quarter: up to
@@ -102,11 +107,12 @@ def update(L, S, d, up=None):
     free = _free(L, pos, cash)
     done = []
     tag = " (monthly sweep)" if month_sweep else " (post-report review)"
-    for sym in sorted(pos):                                  # rule sells: the whole slot goes to cash
+    for sym in sorted(pos):                                  # rule sells: any day once ready, the whole slot goes to cash (v1.14)
         x = sig.loc[sym] if sym in sig.index else None
-        if x is not None and x.state == "SELL" and bool(x.get("ready", True)) and (bool(x.get("in_review")) or month_sweep or "delisted" in str(x.why)):
+        if x is not None and x.state == "SELL" and bool(x.get("ready", True)):
             val = pos[sym] * x.price
-            _trade(L, d, sym, "SELL", pos.pop(sym), x.price, x.why + tag, px_date)
+            sell_tag = tag if (bool(x.get("in_review")) or month_sweep) else " (rule sell)"
+            _trade(L, d, sym, "SELL", pos.pop(sym), x.price, x.why + sell_tag, px_date)
             free.append(val); done.append(("SELL", sym))
     if prune_day:                                            # quarterly prune: least upside left
         weak = sorted((k for k in pos if _upside(up, k) < C.PRUNE_UPSIDE and k in sig.index and bool(sig.loc[k].get("ready", True))),

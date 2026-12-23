@@ -55,24 +55,26 @@ def _dm(d):
 
 def pending(r, price_date, full=False):
     """Every reason a BUY (not held) / SELL (held) signal is not traded yet -> list of plain-language reasons ([] = trades
-    at the next close). Mirrors portfolio.update: trade only when the data is ready AND (post-report review OR month start);
-    a BUY with an empty slot free (full=False) is bought at the next close whatever the date (v1.11 refill)."""
+    at the next close). Mirrors portfolio.update: a SELL trades as soon as the data is ready, any day (v1.14); a BUY
+    still needs post-report review OR month start, unless an empty slot is free (full=False bought at the next close
+    whatever the date, v1.11 refill)."""
     act = "sold" if r.get("state") == "SELL" else "bought"
     wt = r.get("wait")
     out = [x for x in wt.split("; ") if x] if isinstance(wt, str) else []
-    rv = r.get("in_review")
-    if not (rv is True or rv == 1) and not out and not (act == "bought" and not full):
-        pd_ = pd.Timestamp(price_date)
-        month = _weekday((pd_ + pd.offsets.MonthBegin(1)).normalize())
-        nxt = r.get("next_report")
-        if nxt:
-            d3 = _weekday(pd.Timestamp(nxt) + pd.Timedelta(days=C.REVIEW[0]))
-            rep = f"the next quarterly report ({nxt}): {act} from day {C.REVIEW[0]} after it ({_dm(d3)}) once analysts have updated"
-        else:
-            rep = "the next quarterly report (date not announced yet)"
-        out.append(f"waiting for {rep} – or at the first close of {month:%B} ({_dm(month)}), whichever comes first")
-    if full and act == "bought":
-        out.append(f"portfolio full ({C.MAX_HOLD} slots): bought only if its 12m upside is ≥ {C.SWAP_BUFFER:.0%} above the weakest holding’s")
+    if act == "bought":
+        rv = r.get("in_review")
+        if not (rv is True or rv == 1) and not out and full:
+            pd_ = pd.Timestamp(price_date)
+            month = _weekday((pd_ + pd.offsets.MonthBegin(1)).normalize())
+            nxt = r.get("next_report")
+            if nxt:
+                d3 = _weekday(pd.Timestamp(nxt) + pd.Timedelta(days=C.REVIEW[0]))
+                rep = f"the next quarterly report ({nxt}): bought from day {C.REVIEW[0]} after it ({_dm(d3)}) once analysts have updated"
+            else:
+                rep = "the next quarterly report (date not announced yet)"
+            out.append(f"waiting for {rep} – or at the first close of {month:%B} ({_dm(month)}), whichever comes first")
+        if full:
+            out.append(f"portfolio full ({C.MAX_HOLD} slots): bought only if its 12m upside is ≥ {C.SWAP_BUFFER:.0%} above the weakest holding’s")
     return out
 
 
