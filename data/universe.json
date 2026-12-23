@@ -1,5 +1,5 @@
 {
-"asof": "2026-11-22",
+"asof": "2026-12-24",
 "stocks": {
 "MMM": {
 "name": "3M",
@@ -50,13 +50,6 @@
 "sp500_added": "2017-03-20",
 "ndx": true
 },
-"AES": {
-"name": "AES Corporation",
-"sector": "Utilities",
-"sp500": true,
-"sp500_added": "1998-10-02",
-"ndx": false
-},
 "AFL": {
 "name": "Aflac",
 "sector": "Financial Services",
@@ -97,13 +90,6 @@
 "sector": "Basic Materials",
 "sp500": true,
 "sp500_added": "2016-07-01",
-"ndx": false
-},
-"ARE": {
-"name": "Alexandria Real Estate Equities",
-"sector": "Real Estate",
-"sp500": true,
-"sp500_added": "2017-03-20",
 "ndx": false
 },
 "ALGN": {
@@ -435,13 +421,6 @@
 "sp500_added": "1999-06-29",
 "ndx": false
 },
-"TECH": {
-"name": "Bio-Techne",
-"sector": "Healthcare",
-"sp500": true,
-"sp500_added": "2021-08-30",
-"ndx": false
-},
 "BIIB": {
 "name": "Biogen",
 "sector": "Healthcare",
@@ -693,6 +672,13 @@
 "sp500": true,
 "sp500_added": "2016-09-08",
 "ndx": true
+},
+"LNG": {
+"name": "Cheniere Energy",
+"sector": "Energy",
+"sp500": true,
+"sp500_added": "2026-12-21",
+"ndx": false
 },
 "CVX": {
 "name": "Chevron Corporation",
@@ -2255,13 +2241,6 @@
 "sp500_added": "1993-07-29",
 "ndx": false
 },
-"MOS": {
-"name": "Mosaic Company (The)",
-"sector": "Basic Materials",
-"sp500": true,
-"sp500_added": "2011-09-26",
-"ndx": false
-},
 "MSI": {
 "name": "Motorola Solutions",
 "sector": "Technology",
@@ -2759,11 +2738,25 @@
 "sp500_added": "2025-09-22",
 "ndx": false
 },
+"RKT": {
+"name": "Rocket Companies",
+"sector": "Financial Services",
+"sp500": true,
+"sp500_added": "2026-12-04",
+"ndx": false
+},
 "ROK": {
 "name": "Rockwell Automation",
 "sector": "Industrials",
 "sp500": true,
 "sp500_added": "2000-03-12",
+"ndx": false
+},
+"ROIV": {
+"name": "Roivant Sciences",
+"sector": "Healthcare",
+"sp500": true,
+"sp500_added": "2026-12-21",
 "ndx": false
 },
 "ROL": {
@@ -2855,6 +2848,13 @@
 "sector": "Technology",
 "sp500": true,
 "sp500_added": "2019-11-21",
+"ndx": false
+},
+"SN": {
+"name": "SharkNinja",
+"sector": "Consumer Cyclical",
+"sp500": true,
+"sp500_added": "2026-12-02",
 "ndx": false
 },
 "SHW": {
@@ -3522,55 +3522,6 @@
 "sp500_added": "2013-06-21",
 "ndx": false
 },
-"MSTR": {
-"name": "MSTR",
-"sector": "Technology",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"MELI": {
-"name": "MELI",
-"sector": "Consumer Cyclical",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"ARM": {
-"name": "ARM",
-"sector": "Technology",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"ZS": {
-"name": "ZS",
-"sector": "Technology",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"INSM": {
-"name": "INSM",
-"sector": "Healthcare",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"FER": {
-"name": "FER",
-"sector": "Industrials",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"AZN": {
-"name": "AZN",
-"sector": "Healthcare",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
 "ALNY": {
 "name": "ALNY",
 "sector": "Healthcare",
@@ -3578,30 +3529,16 @@
 "sp500_added": null,
 "ndx": true
 },
-"TEAM": {
-"name": "TEAM",
+"ASML": {
+"name": "ASML",
 "sector": "Technology",
 "sp500": false,
 "sp500_added": null,
 "ndx": true
 },
-"TRI": {
-"name": "TRI",
+"FER": {
+"name": "FER",
 "sector": "Industrials",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"WBD": {
-"name": "WBD",
-"sector": "Communication Services",
-"sp500": false,
-"sp500_added": null,
-"ndx": true
-},
-"CCEP": {
-"name": "CCEP",
-"sector": "Consumer Defensive",
 "sp500": false,
 "sp500_added": null,
 "ndx": true
@@ -3620,8 +3557,50 @@
 "sp500_added": null,
 "ndx": true
 },
-"ASML": {
-"name": "ASML",
+"WBD": {
+"name": "WBD",
+"sector": "Communication Services",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"AZN": {
+"name": "AZN",
+"sector": "Healthcare",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"TEAM": {
+"name": "TEAM",
+"sector": "Technology",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"ARM": {
+"name": "ARM",
+"sector": "Technology",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"ZS": {
+"name": "ZS",
+"sector": "Technology",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"MELI": {
+"name": "MELI",
+"sector": "Consumer Cyclical",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"MSTR": {
+"name": "MSTR",
 "sector": "Technology",
 "sp500": false,
 "sp500_added": null,
@@ -3630,6 +3609,27 @@
 "PDD": {
 "name": "PDD",
 "sector": "Consumer Cyclical",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"INSM": {
+"name": "INSM",
+"sector": "Healthcare",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"TRI": {
+"name": "TRI",
+"sector": "Industrials",
+"sp500": false,
+"sp500_added": null,
+"ndx": true
+},
+"CCEP": {
+"name": "CCEP",
+"sector": "Consumer Defensive",
 "sp500": false,
 "sp500_added": null,
 "ndx": true

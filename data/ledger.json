@@ -252,6 +252,16 @@
    "price": 699.42,
    "value": 12895.08,
    "reason": "weakest forecast year +60.2% < G out 62.7% (reconstructed from signal history) (rule sell)"
+  },
+  {
+   "date": "2026-12-24",
+   "price_date": "2026-12-22",
+   "sym": "APH",
+   "side": "BUY",
+   "shares": 162.796113,
+   "price": 79.21,
+   "value": 12895.08,
+   "reason": "trailing +43% and every forecast year (weakest +1 +29.7%) >= G in 23.9% (empty-slot refill)"
   }
  ],
  "runs": [
@@ -292,10 +302,9 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-24"
  ],
- "last_close": "2026-12-17",
- "free": [
-  12895.08
- ]
+ "last_close": "2026-12-22",
+ "free": []
 }
