@@ -178,7 +178,7 @@ td.below{background:var(--sellbg)!important;color:var(--sell)!important;font-wei
     <p class="cap">Point-in-time universe (a stock is a candidate only after joining the S&amp;P 500 / Nasdaq-100). Forecast = actual EPS leaning 40% on recent growth (as analysts anchor), plus a 30% random error; 100 simulations. Trades happen 3 trading days after each earnings report (once analysts have updated), on actual daily prices. 10 fixed slots (start full, closest near-misses fill), whole-slot swaps when a newcomer is at least 5 points stronger (growth margin), quarterly sale of every holding below its buy bar; spare slots earn the T-bill rate. After Sep 2026 today's consensus is used. Shaded: 5th to 95th percentile of the runs.</p>
     <div class="tiles" id="btTilesA"></div><div class="legend" id="btLegA"></div><div class="chart" id="btChartA"></div>
     <h3>By calendar year (median run vs QQQ)</h3><table id="btYears"></table>
-    <h3>Sensitivity: universe and forecast quality (30% error, median of 100 runs)</h3><table id="btPit"></table></div>
+    <h3>Sensitivity: universe, anchoring and forecast error (median of 100 runs)</h3><p class="cap">Last row: the live setting (point-in-time, w=0.6) re-run with 50% forecast error instead of 30% - the edge barely moves, so the strategy isn't relying on unrealistically precise forecasts.</p><table id="btPit"></table></div>
   <div class="card"><h2>Rule versions compared</h2><p class="cap">Month-end trading, no slots or report delay (compares rules only; the delay costs about 3–4 points a year). Row marked “live rule” = the current rule. The threshold grid used an earlier version (2-year average).</p><table id="btVer"></table></div>
   <div class="card"><h2>Backtest 2: Jan 2008 to Sep 2024, long run</h2>
     <p class="cap">Today's index members (survivors: the equal-weight universe itself beats the S&amp;P 500, so compare with it); forecast = actual EPS ± 20% / 30% random error; trades 3 trading days after each report; log scale. 10 fixed slots, swaps and quarterly sales by 12m upside (below 10%), spare slots in T-bills. One simulation shown.</p>
@@ -622,7 +622,7 @@ function stratInit() {
   legend('btLegA', [['Strategy (median run)', '--s1'], ['QQQ', '--s2'], ['SPY', '--s4']]);
   document.getElementById('btYears').innerHTML = '<tr><th class="l">Year</th><th>Strategy (median)</th><th>QQQ</th><th>Difference</th></tr>' +
     Object.entries(A.years).map(([y, v]) => `<tr><td class="l">${y}</td><td class="${cls(v.median)}">${pct(v.median, 1)}</td><td class="${cls(v.qqq)}">${pct(v.qqq, 1)}</td><td class="${cls(v.median - v.qqq)}">${pct(v.median - v.qqq, 1)}</td></tr>`).join('');
-  table('btPit', [{k: 'universe', h: 'Universe', l: 1}, {k: 'anchoring w', h: 'Weight on actual EPS (w)', f: r => r['anchoring w'].toFixed(1)}, {k: 'CAGR median', h: 'CAGR (median)'},
+  table('btPit', [{k: 'universe', h: 'Universe', l: 1}, {k: 'anchoring w', h: 'Weight on actual EPS (w)', f: r => r['anchoring w'].toFixed(1)}, {k: 'noise', h: 'Forecast noise'}, {k: 'CAGR median', h: 'CAGR (median)'},
     {k: '5th..95th', h: '5th…95th'}, {k: 'max DD', h: 'Max DD'}, {k: 'Sortino', h: 'Sortino'}, {k: 'stocks', h: 'Stocks held'}], B.pit, {});
   const s = Bs.strategy, q = Bs.QQQ, e = Bs.EW;
   tl('btTilesB', [['Strategy', pct(s.cagr, 1) + '/yr', `DD ${pctu(s.dd)}, Sortino ${s.sortino.toFixed(2)}`], ['QQQ', pct(q.cagr, 1) + '/yr', `DD ${pctu(q.dd)}, Sortino ${q.sortino.toFixed(2)}`],

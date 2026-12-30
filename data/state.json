@@ -4,12 +4,6 @@
    "utc": "2026-10-24 16:18",
    "eps_fetched": 0,
    "trades": 0,
-   "secs": 15
-  },
-  {
-   "utc": "2026-10-24 16:18",
-   "eps_fetched": 0,
-   "trades": 0,
    "secs": 13
   },
   {
@@ -359,6 +353,12 @@
    "eps_fetched": 503,
    "trades": 1,
    "secs": 3452
+  },
+  {
+   "utc": "2026-12-30 14:57",
+   "eps_fetched": 0,
+   "trades": 0,
+   "secs": 31
   }
  ]
 }
